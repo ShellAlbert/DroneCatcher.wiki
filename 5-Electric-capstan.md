@@ -26,3 +26,14 @@ Command List
 //5a a5 02 04 00 00 00 02 00 00 00 00:auto move anti-clockwise.   
 
 
+电机的电压电流计算   
+根据原理图得到如下计算公式      
+ADC Voltage=Power Voltage/37+1.24   
+因为ADC1在STM32CubeIDE配置为16bit，故满量程即为2^16-1=65535   
+如果ADC采样得到值为32110,那么   
+ADC的电压值就VADC=32110/(2^16-1)*3.3V=1.62V   
+使用万用表测量得到的电压值为1.568V，稍微有点差距。   
+由此得到   
+1.62=Power Voltage/37+1.24   整理得到   
+Power Voltage=14.06V   
+则Agilent U8031A电源上显示上电压值是12.50V，还是有差距的。    
