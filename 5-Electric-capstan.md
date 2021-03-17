@@ -38,3 +38,5 @@ ADC的电压值就VADC=32110/(2^16-1)*3.3V=1.62V
 1.62=Power Voltage/37+1.24   整理得到   
 Power Voltage=14.06V   
 则Agilent U8031A电源上显示上电压值是12.50V，还是有差距的。    
+
+![](https://github.com/ShellAlbert/DroneCatcher/blob/main/Images/current.png)     
