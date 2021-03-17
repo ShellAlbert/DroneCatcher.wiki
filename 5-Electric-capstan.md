@@ -12,6 +12,9 @@ Sync1 Sync2 Command DataLen    Data      CRC32
 5a     a5     01       04    xxxxxxxx  xxxxxxxx  
 
 Command List  
+0.00:Stop motor immediately.    
+立刻无条件停止电机。    
+//5a a5 00 04 00 00 00 00 00 00 00 00    
 1.01:Manual motor rotate control.TIM17 timeout to stop.  
 手动控制模式下，转动量由TIM17溢出中断时长控制，可调大可调小。   
 //5a a5 01 04 00 00 00 01 00 00 00 00:manual move clockwise.   
