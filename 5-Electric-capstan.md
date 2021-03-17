@@ -4,22 +4,22 @@
 ![](https://github.com/ShellAlbert/DroneCatcher/blob/main/Images/8.png)
 ![](https://github.com/ShellAlbert/DroneCatcher/blob/main/Images/hbridge.png)
 
-电机控制方法
-PWM1/PWM2始终输出，控制功率驱动电路的SD(ShutDown)信号来开启或切断。
+电机控制方法   
+PWM1/PWM2始终输出，控制功率驱动电路的SD(ShutDown)信号来开启或切断。   
 
 控制指令
-Sync1 Sync2 Command DataLen    Data      CRC32
-5a     a5     01       04    xxxxxxxx  xxxxxxxx
+Sync1 Sync2 Command DataLen    Data      CRC32  
+5a     a5     01       04    xxxxxxxx  xxxxxxxx  
 
-Command List
-1.01:Manual motor rotate control.TIM17 timeout to stop.
-手动控制模式下，转动量由TIM17溢出中断时长控制，可调大可调小。
-//5a a5 01 04 00 00 00 01 00 00 00 00:manual move clockwise.
-//5a a5 01 04 00 00 00 02 00 00 00 00:manual move anti-clockwise.
-2.02:Auto motor rotate control.No Stop!
-自动控制模式下，电机始终正转或反转，直到收机停止指令或超过电流阈值。
-电机正转收线，当电流值超过预设阈值时，电机反转放线N秒后，再次正转收线，如此往复。
-//5a a5 02 04 00 00 00 01 00 00 00 00:auto move clockwise.
-//5a a5 02 04 00 00 00 02 00 00 00 00:auto move anti-clockwise.
+Command List  
+1.01:Manual motor rotate control.TIM17 timeout to stop.  
+手动控制模式下，转动量由TIM17溢出中断时长控制，可调大可调小。   
+//5a a5 01 04 00 00 00 01 00 00 00 00:manual move clockwise.   
+//5a a5 01 04 00 00 00 02 00 00 00 00:manual move anti-clockwise.   
+2.02:Auto motor rotate control.No Stop!   
+自动控制模式下，电机始终正转或反转，直到收机停止指令或超过电流阈值。   
+电机正转收线，当电流值超过预设阈值时，电机反转放线N秒后，再次正转收线，如此往复。   
+//5a a5 02 04 00 00 00 01 00 00 00 00:auto move clockwise.   
+//5a a5 02 04 00 00 00 02 00 00 00 00:auto move anti-clockwise.   
 
 
